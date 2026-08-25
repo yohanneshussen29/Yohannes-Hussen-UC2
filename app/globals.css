@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --color-navy: #131b2e;
+  --color-navy-light: #2d3850;
+  --color-gold: #7a580f;
+  --color-page-bg: #f7f9fb;
+  --color-border-subtle: #c6c6cd;
+  --color-ink: #191c1e;
+  --color-ink-muted: #45464d;
+}
+
+@theme inline {
+  --color-navy: var(--color-navy);
+  --color-navy-light: var(--color-navy-light);
+  --color-gold: var(--color-gold);
+  --color-page-bg: var(--color-page-bg);
+  --color-border-subtle: var(--color-border-subtle);
+  --color-ink: var(--color-ink);
+  --color-ink-muted: var(--color-ink-muted);
+  --font-serif: var(--font-source-serif-4);
+  --font-sans: var(--font-hanken-grotesk);
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+body {
+  background: var(--color-page-bg);
+  color: var(--color-ink);
+}
+
+.material-symbols-outlined {
+  font-variation-settings:
+    "FILL" 0,
+    "wght" 400,
+    "GRAD" 0,
+    "opsz" 24;
+}
